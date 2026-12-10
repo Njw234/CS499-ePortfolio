@@ -4,66 +4,208 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nick Williams | CS 499 ePortfolio</title>
+  <meta name="description" content="Computer Science capstone ePortfolio for Nick Williams, Southern New Hampshire University.">
   <style>
-    :root { --bg:#f7f8fa; --text:#1d2330; --accent:#1f4fa3; --card:#ffffff; }
+    :root { --bg:#f7f8fa; --text:#1d2330; --muted:#556070; --accent:#1f4fa3; --accent-soft:#e8eefa; --card:#ffffff; --border:#dde2ea; }
     * { box-sizing:border-box; }
-    body { margin:0; font-family:system-ui, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
-    header { background:var(--accent); color:#fff; padding:2rem 1rem; text-align:center; }
-    header h1 { margin:0; }
-    nav { background:#fff; border-bottom:1px solid #ddd; position:sticky; top:0; }
-    nav ul { list-style:none; margin:0 auto; padding:0.75rem 1rem; display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; max-width:960px; }
-    nav a { color:var(--accent); text-decoration:none; font-weight:600; }
-    nav a:hover, nav a:focus { text-decoration:underline; }
-    main { max-width:960px; margin:0 auto; padding:1.5rem 1rem; }
-    section { background:var(--card); border-radius:8px; padding:1.25rem 1.5rem; margin-bottom:1.25rem; box-shadow:0 1px 3px rgba(0,0,0,0.08); }
-    footer { text-align:center; padding:1.5rem; font-size:0.9rem; color:#555; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    a { color:var(--accent); }
+    a:focus-visible { outline:3px solid #f2b705; outline-offset:2px; }
+    .skip { position:absolute; left:-999px; top:0; background:#fff; padding:.5rem 1rem; }
+    .skip:focus { left:1rem; z-index:10; }
+    header { background:var(--accent); color:#fff; padding:2.5rem 1rem 2rem; text-align:center; }
+    header h1 { margin:0; font-size:2.2rem; }
+    header p { margin:.4rem 0 0; opacity:.92; }
+    header .links { margin-top:1rem; }
+    header .links a { color:#fff; margin:0 .5rem; font-weight:600; }
+    nav { background:#fff; border-bottom:1px solid var(--border); position:sticky; top:0; z-index:5; }
+    nav ul { list-style:none; margin:0 auto; padding:.75rem 1rem; display:flex; flex-wrap:wrap; gap:.5rem 1.25rem; justify-content:center; max-width:980px; }
+    nav a { text-decoration:none; font-weight:600; }
+    nav a:hover { text-decoration:underline; }
+    main { max-width:980px; margin:0 auto; padding:1.5rem 1rem 2rem; }
+    section { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:1.5rem 1.75rem; margin-bottom:1.5rem; scroll-margin-top:4rem; }
+    h2 { margin-top:0; color:var(--accent); }
+    h3 { margin-bottom:.3rem; }
+    .tag { display:inline-block; background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:.1rem .7rem; font-size:.85rem; font-weight:600; margin:.15rem .25rem .15rem 0; }
+    .btns { display:flex; flex-wrap:wrap; gap:.6rem; margin-top:1rem; }
+    .btn { display:inline-block; padding:.55rem 1rem; border-radius:6px; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; }
+    .btn.secondary { background:#fff; color:var(--accent); border:1px solid var(--accent); }
+    .btn:hover { opacity:.9; }
+    ul.points li { margin-bottom:.3rem; }
+    .compare { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-top:1rem; }
+    .compare div { background:var(--bg); border:1px solid var(--border); border-radius:8px; padding:1rem; }
+    .compare h4 { margin:.0 0 .4rem; }
+    .muted { color:var(--muted); }
+    table { width:100%; border-collapse:collapse; margin-top:.5rem; }
+    th, td { text-align:left; padding:.55rem .6rem; border-bottom:1px solid var(--border); vertical-align:top; }
+    th { background:var(--accent-soft); }
+    footer { text-align:center; padding:1.5rem; font-size:.9rem; color:var(--muted); }
+    @media (max-width:640px) { .compare { grid-template-columns:1fr; } section { padding:1.2rem; } }
   </style>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header>
     <h1>Nick Williams</h1>
-    <p>Computer Science Capstone ePortfolio | SNHU</p>
+    <p>B.S. Computer Science, Southern New Hampshire University</p>
+    <p>Concentration: UI/UX Design and Game Development</p>
+    <div class="links">
+      <a href="https://github.com/njw234">GitHub</a>
+      <a href="https://linkedin.com/in/nick-williams-18800b324">LinkedIn</a>
+      <a href="https://github.com/Njw234/CS499-ePortfolio">Repository</a>
+    </div>
   </header>
 
   <nav aria-label="Main navigation">
     <ul>
       <li><a href="#self-assessment">Self-Assessment</a></li>
       <li><a href="#code-review">Code Review</a></li>
+      <li><a href="#artifact">Artifact</a></li>
       <li><a href="#enhancement-one">Software Design</a></li>
       <li><a href="#enhancement-two">Algorithms</a></li>
       <li><a href="#enhancement-three">Databases</a></li>
+      <li><a href="#outcomes">Outcomes</a></li>
     </ul>
   </nav>
 
-  <main>
+  <main id="main">
     <section id="self-assessment">
       <h2>Professional Self-Assessment</h2>
-      <p>Coming in Module Seven.</p>
+      <p>My time in the Computer Science program at Southern New Hampshire University, and this capstone in particular, changed how I see myself as a developer. When I started, I mostly cared about getting a feature to work. Now I think about who will maintain the code, how it will fail, and who could abuse it. This portfolio shows that change. It also shows what I want to do next: build deep, interactive systems, especially games and the interfaces players use, on code that holds up.</p>
+
+      <h3>Collaborating in a Team Environment</h3>
+      <p>Most of my best work has been done with other people. As a UI/UX Designer intern at Alterea Inc., I work with designers and developers on the educational game <em>Agents of Influence</em>, where accessibility decisions must be agreed on as a team. I also write Unreal Engine code as a freelance programmer for Side Quest Studios and Anxsious Potato Studio, and I contribute to Project Meridian, a team Unreal Engine 5 project. In those repositories I use branches, pull requests, and code review every day. My job as a team lead at Walmart taught me how to delegate, give feedback, and keep a group on track when things are moving fast. I bring the same habits to software teams.</p>
+
+      <h3>Communicating with Stakeholders</h3>
+      <p>As a project management intern on EchoAi at IPMD, I turned stakeholder needs into tracked tasks and status updates that non-technical team members could act on. In this capstone I recorded a code review video for a manager or peer audience. It explains what the Smart Inventory app did, where it fell short, and why each planned change was worth making. In CS-305 I wrote a vulnerability assessment report for a fictional financial client, which taught me to describe technical risk in business terms.</p>
+
+      <h3>Data Structures and Algorithms</h3>
+      <p>CS-260 gave me the fundamentals, and I have used them since. In CS-370 I built a deep Q-learning agent that learned to solve a maze, which meant tuning exploration and replay memory until training converged. For this capstone I added a HashMap index, merge sort, binary-search prefix lookup, and a min-heap low-stock monitor to Smart Inventory. Each choice involved trade-offs I can explain, such as using more memory to get constant-time lookups.</p>
+
+      <h3>Software Engineering and Databases</h3>
+      <p>CS-320 taught me test-driven habits with JUnit 5, and I applied them here: the artifact went from zero tests to more than 50. I refactored the app into MVVM so the logic can be tested apart from the UI. On the database side, CS-340 had me build a Python CRUD module and a Dash dashboard on MongoDB. In this capstone I moved Smart Inventory from raw SQLite to Room, with foreign keys, indexes, an audit log, and versioned migrations.</p>
+
+      <h3>Security</h3>
+      <p>CS-305 gave me a security mindset that shows up in all of my enhancements. In my code review I found that users could pick their own admin role at signup, that roles were never enforced after login, and that passwords were stored in plain text. The final artifact validates all input in one place, hashes passwords with salted PBKDF2, enforces roles in the repository layer, and keeps an audit trail of changes.</p>
+
+      <h3>How the Artifacts Fit Together</h3>
+      <p>This portfolio uses one artifact, the Smart Inventory Android app from CS-360, and enhances it in all three categories. I chose one artifact on purpose so you can follow a single codebase from a working student project to something closer to production quality:</p>
+      <ul class="points">
+        <li><strong>Software Design and Engineering:</strong> MVVM architecture, centralized validation and error handling, and a JUnit test suite.</li>
+        <li><strong>Algorithms and Data Structures:</strong> indexed lookups, sorting and searching, and min-heap low-stock alerts.</li>
+        <li><strong>Databases:</strong> Room migration, secure password storage, role enforcement, constraints, and auditing.</li>
+      </ul>
+      <div class="btns">
+        <a class="btn secondary" href="docs/CS499_Professional_Self_Assessment.pdf">Self-Assessment (PDF)</a>
+      </div>
     </section>
 
     <section id="code-review">
       <h2>Code Review</h2>
-      <p>Video walkthrough of the original Smart Inventory app and planned enhancements. Coming in Module Two.</p>
+      <p>Before I made any changes, I recorded an informal code review of the original Smart Inventory app for a peer or manager audience. It covers three parts:</p>
+      <ul class="points">
+        <li><strong>Existing functionality:</strong> a walkthrough of login, the inventory grid, and SMS alerts.</li>
+        <li><strong>Code analysis:</strong> structure, logic, efficiency, security, testing, and documentation issues.</li>
+        <li><strong>Planned enhancements:</strong> the changes for each category and how they map to the five course outcomes.</li>
+      </ul>
+      <div class="btns">
+        <a class="btn" href="YOUTUBE_LINK_HERE" target="_blank" rel="noopener">Watch the Code Review (YouTube)</a>
+      </div>
+    </section>
+
+    <section id="artifact">
+      <h2>Artifact: Smart Inventory (CS-360)</h2>
+      <p>Smart Inventory is an Android app written in Java that I built in CS-360: Mobile Architecture and Programming. Warehouse staff can log in, view and edit stock items, and get SMS alerts when stock runs low. The original version kept all of its logic inside Activities, stored passwords in plain text, and had no tests. You can compare the original and enhanced code below.</p>
+      <div class="compare">
+        <div>
+          <h4>Original</h4>
+          <p class="muted">4 Activity classes and a SQLite DatabaseHelper. No tests.</p>
+          <a href="https://github.com/Njw234/CS499-ePortfolio/tree/main/original">Browse code</a> | <a href="docs/Original_Code.zip">Download zip</a>
+        </div>
+        <div>
+          <h4>Enhanced</h4>
+          <p class="muted">MVVM layers, validation, an algorithms package, and a JUnit test suite.</p>
+          <a href="https://github.com/Njw234/CS499-ePortfolio/tree/main/enhanced">Browse code</a> | <a href="docs/Enhanced_Code.zip">Download zip</a>
+        </div>
+      </div>
     </section>
 
     <section id="enhancement-one">
       <h2>Enhancement One: Software Design and Engineering</h2>
-      <p>MVVM refactor of the Smart Inventory Android app.</p>
+      <span class="tag">Outcome 2</span><span class="tag">Outcome 3</span><span class="tag">Outcome 4</span><span class="tag">Outcome 5</span>
+      <p>I refactored the app from Activities that handled everything into an MVVM architecture with models, repositories, ViewModels, and LiveData.</p>
+      <ul class="points">
+        <li>Repository and data-source interfaces separate the data layer from the UI.</li>
+        <li>A central <code>InputValidator</code> and <code>ErrorHandler</code> replace scattered checks and crashes.</li>
+        <li>A RecyclerView with DiffUtil replaces the manual grid.</li>
+        <li>26 JUnit tests use fake in-memory data sources.</li>
+      </ul>
+      <div class="btns">
+        <a class="btn" href="docs/CS499_Milestone2_Narrative.pdf">Read the Narrative (PDF)</a>
+        <a class="btn secondary" href="https://github.com/Njw234/CS499-ePortfolio/tree/main/enhanced/app/src/main/java/com/example/nickwilliamscs360project2">View Code</a>
+      </div>
     </section>
 
     <section id="enhancement-two">
       <h2>Enhancement Two: Algorithms and Data Structures</h2>
-      <p>Hash-based lookups, sorting, and a priority queue for low-stock alerts.</p>
+      <span class="tag">Outcome 3</span><span class="tag">Outcome 4</span>
+      <p>I added an <code>algorithms</code> package and wired it into the inventory screen.</p>
+      <ul class="points">
+        <li><strong>InventoryIndex:</strong> HashMaps for O(1) lookup by ID and name, plus binary-search prefix search.</li>
+        <li><strong>MergeSort:</strong> a stable O(n log n) sort by name or quantity, selected from a sort menu.</li>
+        <li><strong>MinHeap / LowStockMonitor:</strong> shows the lowest-stock items first in a "Restock soon" banner.</li>
+        <li>27 new tests, for 53 in total.</li>
+      </ul>
+      <div class="btns">
+        <a class="btn" href="docs/CS499_Milestone3_Narrative.pdf">Read the Narrative (PDF)</a>
+        <a class="btn secondary" href="https://github.com/Njw234/CS499-ePortfolio/tree/main/enhanced/app/src/main/java/com/example/nickwilliamscs360project2/algorithms">View Code</a>
+      </div>
     </section>
 
     <section id="enhancement-three">
       <h2>Enhancement Three: Databases</h2>
-      <p>Room migration, password hashing, indexing, and audit logging.</p>
+      <span class="tag">Outcome 3</span><span class="tag">Outcome 4</span><span class="tag">Outcome 5</span>
+      <p>I moved the data layer from a hand-written SQLite helper to Room and fixed the security problems I found in the code review.</p>
+      <ul class="points">
+        <li>Room entities for users, inventory, and an audit log, with foreign keys, indexes, and constraints.</li>
+        <li>Passwords hashed with salted PBKDF2 instead of stored in plain text.</li>
+        <li>Roles enforced in the repository layer, so users can no longer pick admin at signup.</li>
+        <li>A versioned migration that keeps existing data instead of dropping the tables.</li>
+      </ul>
+      <div class="btns">
+        <a class="btn" href="docs/CS499_Milestone4_Narrative.pdf">Read the Narrative (PDF)</a>
+        <a class="btn secondary" href="https://github.com/Njw234/CS499-ePortfolio/tree/main/enhanced">View Code</a>
+      </div>
+    </section>
+
+    <section id="outcomes">
+      <h2>Course Outcomes</h2>
+      <table>
+        <thead><tr><th scope="col">Outcome</th><th scope="col">Where it is shown</th></tr></thead>
+        <tbody>
+          <tr><td>1. Collaborative environments</td><td>Code review video, in-code comments, team experience in the self-assessment</td></tr>
+          <tr><td>2. Professional communication</td><td>Code review, narratives, self-assessment, this site</td></tr>
+          <tr><td>3. Computing solutions and trade-offs</td><td>MVVM design, choice of algorithms and data structures, database schema</td></tr>
+          <tr><td>4. Well-founded techniques and tools</td><td>JUnit testing, Android Jetpack, Room, Git</td></tr>
+          <tr><td>5. Security mindset</td><td>Input validation, PBKDF2 hashing, role enforcement, audit log</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="more">
+      <h2>Additional Materials</h2>
+      <ul class="points">
+        <li><a href="docs/CS499_Journal_2.pdf">Module Two Journal: Code Review Practices</a></li>
+        <li><a href="docs/CS499_Journal_3.pdf">Module Three Journal: ePortfolio</a></li>
+        <li><a href="docs/CS499_Journal_4.pdf">Module Four Journal: Career Goals</a></li>
+      </ul>
+      <p class="muted"><strong>AI usage:</strong> I used Anthropic's Claude to help with code refactoring, test scaffolding, and drafting written content. I reviewed, tested, and revised all of the work.</p>
     </section>
   </main>
 
   <footer>
-    <p><a href="https://github.com/njw234">GitHub</a> | <a href="https://linkedin.com/in/nick-williams-18800b324">LinkedIn</a></p>
+    <p>&copy; 2026 Nick Williams | <a href="https://github.com/njw234">GitHub</a> | <a href="https://linkedin.com/in/nick-williams-18800b324">LinkedIn</a></p>
   </footer>
 </body>
 </html>
