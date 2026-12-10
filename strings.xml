@@ -1,9 +1,0 @@
-<resources>
-    <string name="app_name">NickWilliamsCS360Project2</string>
-
-    <string-array name = "roles_array">
-        <item>Floor Worker</item>
-        <item>Manager</item>
-        <item>Business Owner</item>
-    </string-array>
-</resources>
